@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusRide | Smart College Mobility</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <h2>CampusRide</h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#rides">Find Rides</a>
+            <a href="#offer">Offer a Ride</a>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>Your Campus. Your Route. Your Ride.</h1>
+
+        <p>
+            Connect with fellow students travelling
+            in the same direction.
+        </p>
+
+        <button onclick="showMessage()">
+            Get Started
+        </button>
+    </section>
+
+    <section class="features">
+        <h2>Travel Together</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Find a Ride</h3>
+                <p>Discover students travelling your way.</p>
+            </div>
+
+            <div class="card">
+                <h3>Offer a Ride</h3>
+                <p>Share your available seats with others.</p>
+            </div>
+
+            <div class="card">
+                <h3>Smart Matching</h3>
+                <p>Find compatible routes and timings.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="ride-section" id="rides">
+    <h2>Find Your Ride</h2>
+    <p>Find students travelling in your direction.</p>
+
+    <div class="ride-form">
+        <input type="text" id="start"
+            placeholder="Starting location">
+
+        <input type="text" id="destination"
+            placeholder="Destination">
+
+        <input type="time" id="travelTime">
+
+        <button onclick="findRide()">Search Rides</button>
+    </div>
+
+    <div id="results"></div>
+    </section>
+    
+    <section class="offer-section" id="offer">
+
+    <h2>Offer a Ride</h2>
+    <p>Have an empty seat? Share your journey with fellow students.</p>
+
+    <div class="offer-form">
+
+        <input type="text" id="driverName" placeholder="Your name">
+
+        <input type="text" id="rideStart" placeholder="Starting location">
+
+        <input type="text" id="rideDestination" placeholder="Destination">
+
+        <input type="time" id="rideTime">
+
+        <select id="vehicle">
+            <option value="">Select vehicle</option>
+            <option value="Car">Car</option>
+            <option value="Bike">Bike</option>
+        </select>
+
+        <input type="number" id="seats" placeholder="Available seats" min="1" max="6">
+
+        <button onclick="offerRide()">Publish Ride</button>
+
+    </div>
+
+    <div id="offerMessage"></div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

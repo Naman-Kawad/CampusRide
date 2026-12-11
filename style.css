@@ -1,0 +1,200 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #172033;
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+}
+
+nav h2 {
+    color: #2563eb;
+    font-size: 26px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #334155;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+/* Hero section */
+
+.hero {
+    min-height: 430px;
+    background: linear-gradient(120deg, #1d4ed8, #0f172a);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero h1 {
+    font-size: 46px;
+    max-width: 750px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #dbeafe;
+    margin-bottom: 30px;
+}
+
+button {
+    background: #fbbf24;
+    color: #172033;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #f59e0b;
+}
+
+/* Features */
+
+.features {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 35px 25px;
+    width: 280px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+.card h3 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.ride-section {
+    padding: 65px 8%;
+    text-align: center;
+    background: #eaf0ff;
+}
+
+.ride-section h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.ride-form {
+    max-width: 750px;
+    margin: 30px auto;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.ride-form input {
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    min-width: 180px;
+}
+
+#results {
+    margin-top: 25px;
+    font-size: 17px;
+}
+
+.offer-section {
+    padding: 65px 8%;
+    text-align: center;
+    background: white;
+}
+
+.offer-section h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.offer-form {
+    max-width: 750px;
+    margin: 30px auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.offer-form input,
+.offer-form select {
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    min-width: 200px;
+}
+
+#offerMessage {
+    margin-top: 20px;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+.ride-card {
+    background: white;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 500px;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 4px 15px #00000012;
+}
+
+.ride-card h3 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.ride-card p {
+    margin: 8px 0;
+    color: #475569;
+}
