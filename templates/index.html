@@ -4,104 +4,316 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CampusRide | Smart College Mobility</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <title>CampusRide | Smart Campus Mobility</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
 </head>
 
 <body>
 
-    <nav>
-        <h2>CampusRide</h2>
-        <div>
+    <!-- NAVIGATION -->
+    <nav class="main-nav">
+        <a href="#home" class="brand">
+            <span class="brand-icon">C</span>
+            CampusRide<span class="brand-dot">.</span>
+        </a>
+
+        <div class="nav-links">
             <a href="#home">Home</a>
+            <a href="#features">Why CampusRide</a>
             <a href="#rides">Find Rides</a>
             <a href="#offer">Offer a Ride</a>
         </div>
+
+        <a href="#rides" class="nav-cta">Get Started ↗</a>
     </nav>
 
-    <section class="hero" id="home">
-        <h1>Your Campus. Your Route. Your Ride.</h1>
 
-        <p>
-            Connect with fellow students travelling
-            in the same direction.
-        </p>
+    <!-- HERO SECTION -->
+    <section class="hero hero-modern" id="home">
 
-        <button onclick="showMessage()">
-            Get Started
-        </button>
+        <div class="hero-content">
+
+            <div class="hero-tag">
+                <span class="status-dot"></span>
+                SMARTER CAMPUS COMMUTING
+            </div>
+
+            <h1>
+                Your journey.<br>
+                Your people.<br>
+                <span>One destination.</span>
+            </h1>
+
+            <p>
+                Connect with fellow students travelling your way.
+                Share rides, discover routes and make every
+                campus journey count.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#rides" class="primary-link">
+                    Find a Ride <span>→</span>
+                </a>
+
+                <a href="#offer" class="secondary-link">
+                    Offer a Ride
+                </a>
+            </div>
+
+            <div class="hero-note">
+                <span>✦</span>
+                Built for students, powered by connections.
+            </div>
+
+        </div>
+
+
+        <!-- DECORATIVE RIDE VISUAL -->
+        <div class="hero-visual">
+
+            <div class="visual-glow"></div>
+
+            <div class="route-label">
+                <span class="status-dot"></span>
+                YOUR NEXT JOURNEY
+            </div>
+
+            <div class="route-card">
+
+                <div class="route-top">
+                    <span>TRAVEL TOGETHER</span>
+                    <span class="route-icon">↗</span>
+                </div>
+
+                <div class="route-point">
+                    <span class="route-circle start-point"></span>
+                    <div>
+                        <small>STARTING POINT</small>
+                        <h3>Your Location</h3>
+                    </div>
+                </div>
+
+                <div class="route-line"></div>
+
+                <div class="route-point">
+                    <span class="route-circle end-point"></span>
+                    <div>
+                        <small>DESTINATION</small>
+                        <h3>Your Campus</h3>
+                    </div>
+                </div>
+
+                <div class="route-bottom">
+                    <span>Find your route</span>
+                    <a href="#rides">Explore →</a>
+                </div>
+
+            </div>
+
+            <div class="floating-card">
+                <span class="floating-icon">✦</span>
+                <div>
+                    <strong>Better together</strong>
+                    <small>Share your journey</small>
+                </div>
+            </div>
+
+        </div>
+
     </section>
 
-    <section class="features">
-        <h2>Travel Together</h2>
 
-        <div class="cards">
-            <div class="card">
-                <h3>Find a Ride</h3>
-                <p>Discover students travelling your way.</p>
-            </div>
+    <!-- INTRODUCTION STRIP -->
+    <section class="intro-strip">
+        <div>
+            <span>01</span>
+            <p>Discover rides</p>
+        </div>
 
-            <div class="card">
-                <h3>Offer a Ride</h3>
-                <p>Share your available seats with others.</p>
-            </div>
+        <div>
+            <span>02</span>
+            <p>Connect with students</p>
+        </div>
 
-            <div class="card">
-                <h3>Smart Matching</h3>
-                <p>Find compatible routes and timings.</p>
-            </div>
+        <div>
+            <span>03</span>
+            <p>Travel together</p>
         </div>
     </section>
 
-    <section class="ride-section" id="rides">
-    <h2>Find Your Ride</h2>
-    <p>Find students travelling in your direction.</p>
 
-    <div class="ride-form">
-        <input type="text" id="start"
-            placeholder="Starting location">
+    <!-- FEATURES -->
+    <section class="features features-modern" id="features">
 
-        <input type="text" id="destination"
-            placeholder="Destination">
+        <div class="section-heading">
+            <span class="eyebrow">WHY CAMPUSRIDE</span>
+            <h2>Make every journey <span>smarter.</span></h2>
+            <p>
+                A simpler way for students to connect,
+                coordinate and commute.
+            </p>
+        </div>
 
-        <input type="time" id="travelTime">
+        <div class="cards">
 
-        <button onclick="findRide()">Search Rides</button>
-    </div>
+            <div class="card feature-card">
+                <div class="feature-icon">⌕</div>
+                <h3>Find a Ride</h3>
+                <p>
+                    Discover students travelling
+                    towards your destination.
+                </p>
+                <a href="#rides">Explore rides →</a>
+            </div>
 
-    <div id="results"></div>
+            <div class="card feature-card">
+                <div class="feature-icon">↗</div>
+                <h3>Offer a Ride</h3>
+                <p>
+                    Share your available seats
+                    and connect with fellow students.
+                </p>
+                <a href="#offer">Publish a ride →</a>
+            </div>
+
+            <div class="card feature-card">
+                <div class="feature-icon">◎</div>
+                <h3>Smart Matching</h3>
+                <p>
+                    Discover compatible journeys
+                    based on routes and timings.
+                </p>
+                <a href="#rides">Find your match →</a>
+            </div>
+
+        </div>
+
     </section>
-    
-    <section class="offer-section" id="offer">
 
-    <h2>Offer a Ride</h2>
-    <p>Have an empty seat? Share your journey with fellow students.</p>
 
-    <div class="offer-form">
+    <!-- FIND A RIDE -->
+    <section class="ride-section ride-modern" id="rides">
 
-        <input type="text" id="driverName" placeholder="Your name">
+        <div class="section-heading">
+            <span class="eyebrow">FIND YOUR JOURNEY</span>
+            <h2>Where are you <span>heading?</span></h2>
+            <p>
+                Search for fellow students travelling
+                in the same direction.
+            </p>
+        </div>
 
-        <input type="text" id="rideStart" placeholder="Starting location">
+        <div class="ride-panel">
 
-        <input type="text" id="rideDestination" placeholder="Destination">
+            <div class="form-heading">
+                <div>
+                    <h3>Find available rides</h3>
+                    <p>Enter your journey details below.</p>
+                </div>
+                <span class="panel-icon">⌕</span>
+            </div>
 
-        <input type="time" id="rideTime">
+            <div class="ride-form">
 
-        <select id="vehicle">
-            <option value="">Select vehicle</option>
-            <option value="Car">Car</option>
-            <option value="Bike">Bike</option>
-        </select>
+                <input type="text" id="start"
+                       placeholder="Starting location">
 
-        <input type="number" id="seats" placeholder="Available seats" min="1" max="6">
+                <input type="text" id="destination"
+                       placeholder="Destination">
 
-        <button onclick="offerRide()">Publish Ride</button>
+                <input type="time" id="travelTime">
 
-    </div>
+                <button onclick="findRide()">
+                    Search Rides →
+                </button>
 
-    <div id="offerMessage"></div>
+            </div>
+
+            <div id="results"></div>
+
+        </div>
 
     </section>
+
+
+    <!-- OFFER A RIDE -->
+    <section class="offer-section offer-modern" id="offer">
+
+        <div class="section-heading">
+            <span class="eyebrow">SHARE YOUR JOURNEY</span>
+            <h2>Have an empty <span>seat?</span></h2>
+            <p>
+                Publish your journey and connect
+                with students travelling your way.
+            </p>
+        </div>
+
+        <div class="offer-panel">
+
+            <div class="form-heading">
+                <div>
+                    <h3>Publish your ride</h3>
+                    <p>Tell other students about your journey.</p>
+                </div>
+                <span class="panel-icon">↗</span>
+            </div>
+
+            <div class="offer-form">
+
+                <input type="text" id="driverName"
+                       placeholder="Your name">
+
+                <input type="text" id="rideStart"
+                       placeholder="Starting location">
+
+                <input type="text" id="rideDestination"
+                       placeholder="Destination">
+
+                <input type="time" id="rideTime">
+
+                <select id="vehicle">
+                    <option value="">Select vehicle</option>
+                    <option value="Car">Car</option>
+                    <option value="Bike">Bike</option>
+                </select>
+
+                <input type="number" id="seats"
+                       placeholder="Available seats"
+                       min="1" max="6">
+
+                <button onclick="offerRide()">
+                    Publish Ride →
+                </button>
+
+            </div>
+
+            <div id="offerMessage"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <a href="#home" class="brand">
+            <span class="brand-icon">C</span>
+            CampusRide<span class="brand-dot">.</span>
+        </a>
+
+        <p>Connecting journeys. Building campus communities.</p>
+
+        <a href="#home" class="back-top">Back to top ↑</a>
+
+        <div class="footer-bottom">
+            © 2026 CampusRide. Built for campus mobility.
+        </div>
+
+    </footer>
 
 
     <script src="{{ url_for('static', filename='script.js') }}"></script>
